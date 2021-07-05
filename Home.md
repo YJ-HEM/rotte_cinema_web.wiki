@@ -10,10 +10,11 @@ YJ-HEM 입니다!
 팀원 (총 3인)  
 
 * 👦 김환수 HwanSu-K  
-  * 프로젝트 기획 및 총괄  
-
+  * 프로젝트 기획 및 총괄 
+  * Backend 개발 및 DB설계
+ 
 * 👧 박은지 nagosooo   
-  * Backend 개발 및 DB설계 담당  
+  * Android 개발 및 DB설계
 
 * 👧 이민주 MinJu-L 
-  * Frontend 개발 및 디자인 담당  
+  * Frontend 개발 및 디자인  
